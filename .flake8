@@ -1,0 +1,8 @@
+[flake8]
+max-line-length = 88
+extend-exclude =
+    .venv,
+    .git,
+    data,
+    datasets_public,
+    vllm-0.10.1
