@@ -21,3 +21,6 @@ exclude = [
     "^datasets_public/",
     "^vllm-0\\.10\\.1/",
 ]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
